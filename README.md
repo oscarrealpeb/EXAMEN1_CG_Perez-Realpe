@@ -1,1 +1,0 @@
-# EXAMEN1_CG_Perez-Realpe
