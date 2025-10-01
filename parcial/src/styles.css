@@ -1,0 +1,13 @@
+/* You can add global styles to this file, and also import other style files */
+ :root{
+ --color-1:#e9cc16;
+ --color-2: #0a081b;
+ --color-3: #ffffff;
+ --border-radius-1: .25rem; 
+ --font-size: 1rem
+ --font-family-1: 'Roboto',sans-serif;
+ }
+
+ body{
+    background-color: var(--color-2);
+ }
